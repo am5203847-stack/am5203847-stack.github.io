@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.adel.safety",
+        "sha256_cert_fingerprints": ["C3:BA:C1:13:CF:50:2C:49:DB:B6:20:73:1C:3C:E3:3A:24:E3:51:AF:20:8B:4B:54:D9:A8:F8:4A:6E:F0:93:42"]
+      }
+    }]
