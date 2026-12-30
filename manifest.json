@@ -1,0 +1,9 @@
+{
+  "name": "Rakaez Safety - ADEL",
+  "short_name": "ADEL Safety",
+  "start_url": "./ar-v10.html",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#ffcc00",
+  "icons": [{"src": "icon-512.png","sizes": "512x512","type": "image/png"}]
+}

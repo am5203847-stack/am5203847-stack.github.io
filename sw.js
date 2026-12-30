@@ -1,0 +1,2 @@
+self.addEventListener('install',e=>{e.waitUntil(caches.open('adel-v11').then(c=>c.addAll(['./ar-v10.html','./manifest.json'])))});
+self.addEventListener('fetch',e=>{e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)))});
