@@ -1,0 +1,70 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><link rel="manifest" href="manifest.json"><link rel="manifest" href="manifest.json"><script>if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js")}</script><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ADEL V16 - PRO FINAL</title><style>body{background:#000;color:#fff;font-family:sans-serif;margin:0;padding:10px}.card{border:2px solid #00ff66;border-radius:20px;padding:15px;background:#111;margin-bottom:15px}h1{color:#00ff66;text-align:center;margin:5px;font-size:22px}.sub{color:#ffcc00;text-align:center;margin-bottom:15px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.inp{background:#000;border:1px solid #ffcc00;color:#fff;padding:10px;border-radius:10px;text-align:center}.btn{background:#ffcc00;color:#000;padding:12px;border-radius:12px;text-align:center;font-weight:bold;margin-top:10px}.tabs{border:1px solid #ffcc00;border-radius:15px;padding:8px;display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:15px 0}.tab{background:#000;border:1px solid #ffcc00;color:#ffcc00;padding:8px 14px;border-radius:10px;font-weight:bold}.tab.active{background:#ffcc00;color:#000}.item{background:#0a1a0a;border-right:4px solid #00ff66;border-left:4px solid #00ff66;border-radius:12px;padding:10px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center}.item b{font-size:16px}.item small{display:block;color:#ccc;font-size:11px;margin-top:3px}.check{width:28px;height:28px}</style>
+<style>
+@media print{
+  button, .no-print, #lockScreen {display:none !important;}
+  body{background:#fff !important; color:#000 !important;}
+  .print-footer{display:block !important; border-top:2px solid #000; margin-top:20px; padding-top:10px; text-align:center; font-size:14px;}
+}
+.print-footer{display:none;}
+</style>
+
+
+<style>
+@media print{
+  button, input[type="text"], input[type="number"], select, .tabs, .no-print, #lockScreen {display:none !important;}
+  body{background:#fff !important; direction:rtl !important;}
+  .checklist{margin-top:0 !important;}
+  .print-header{display:block !important; text-align:center; border-bottom:2px solid #000; padding-bottom:10px; margin-bottom:15px;}
+  .print-footer{display:block !important; border-top:2px solid #000; margin-top:20px; padding-top:10px; text-align:center; font-size:14px; page-break-inside:avoid;}
+}
+.print-header, .print-footer{display:none;}
+</style>
+<div class="print-header"><b style="font-size:20px">ADEL Safety - V14 PRO | SBG Rakaez A-4</b><br>تقرير تفتيش PPE - 16 بند</div>
+<div class="print-footer">
+<b>المهندس: عادل محمود | التليفون: 01116126059 | التاريخ: 30/12/2026</b><br>
+النتيجة: 16 / 16 - مطابق ✅ | التوقيع: ____________________<br>
+ADEL Safety - جميع الحقوق محفوظة
+</div>
+<style>@media print{button{display:none !important;}}</style></head><body>
+<div id="lockScreen" style="position:fixed;top:0;left:0;right:0;bottom:0;background:#000;z-index:9999;text-align:center;padding:30px;color:#fff;font-family:sans-serif">
+<h1 style="color:#00ff66">ADEL Safety - V12</h1>
+<p>تطبيق تفتيش السلامة - SBG Rakaez</p>
+<p style="color:#ffcc00">النسخة الكاملة مفعلة بكود</p>
+<input id="codeInput" placeholder="ادخل كود التفعيل" style="padding:15px;width:90%;border:2px solid #ffcc00;background:#111;color:#fff;border-radius:12px;text-align:center;font-size:18px">
+<br><br>
+<button onclick="checkCode()" style="background:#ffcc00;color:#000;padding:15px 40px;border:none;border-radius:12px;font-weight:bold;font-size:18px">تفعيل</button>
+<p id="msg" style="color:red"></p>
+<p style="margin-top:20px">للحصول على الكود تواصل مع:<br><b style="color:#00ff66">م/ عادل - 01116126059</b></p>
+<p style="font-size:12px;color:#aaa">نسخة تجريبية 3 أيام مجاناً</p>
+</div>
+<script>
+if(localStorage.getItem('adel_activated')==='yes'){document.getElementById('lockScreen').style.display='none';}
+function checkCode(){
+  let c=document.getElementById('codeInput').value.trim();
+  if(c==='ADEL-2026' || c==='ADEL-PRO' || c==='SBG-2026'){
+    localStorage.setItem('adel_activated','yes');
+    document.getElementById('lockScreen').style.display='none';
+    alert('تم التفعيل بنجاح - مرحباً يا هندسة');
+  }else{
+    document.getElementById('msg').innerText='كود غلط - تواصل مع م/ عادل 01116126059';
+  }
+}
+</script>
+<div class="card"><h1>ADEL V16 - PRO - تعليمات السلامة</h1><div class="sub">PPE 16 بند كامل - الفرعون</div><div class="grid"><input class="inp" value="SBG Rakaez A-4"><input class="inp" value="PPE"><input class="inp" value="Zone 1"><input class="inp" value="100 m2"></div><div class="btn" onclick="window.print()">حفظ PDF / طباعة</div></div><div class="tabs"><div class="tab">Scaffold 30</div><div class="tab active">PPE 16</div><div class="tab">PTW 21</div></div>
+<div class="item"><div><b>1- خوذة - Helmet</b><small>صلاحية 3 سنين، افحص الشرخ، اربط الحزام - لا تستخدم مكسورة</small></div><input type="checkbox" class="check" checked></div>
+<div class="item"><div><b>2- نظارة - Glasses</b><small>نظيفة ضد الضباب - تحمي من الشرر والغبار</small></div><input type="checkbox" class="check" checked></div>
+<div class="item"><div><b>3- حزام أمان - Harness</b><small>صلاحية 5 سنين، افحص الخياطة والهوك - لا تستخدم ممزق</small></div><input type="checkbox" class="check" checked></div>
+<div class="item"><div><b>4- جوانتي - Gloves</b><small>مقاس مناسب وجاف - يحمي من الجروح والكيماويات</small></div><input type="checkbox" class="check" checked></div>
+<div class="item"><div><b>5- سيفتي - Shoes</b><small>مقدمة حديد، نعل ضد الانزلاق - يمنع إصابة القدم</small></div><input type="checkbox" class="check" checked></div>
+<div class="item"><div><b>6- سترة - Vest</b><small>عاكس سليم ونظيف - لازم تبان للمعدات ليلا</small></div><input type="checkbox" class="check" checked></div>
+<div class="item"><div><b>7- واقي وجه - Face Shield</b><small>للصاروخ والقطع - يحمي الوجه كامل</small></div><input type="checkbox" class="check" checked></div>
+<div class="item"><div><b>8- أذن - Ear Muff</b><small>أكثر من 85 ديسيبل - يمنع ضعف السمع</small></div><input type="checkbox" class="check" checked></div>
+<div class="item"><div><b>9- كمامة - Mask</b><small>محكمة على الوجه، فلتر نظيف - يمنع استنشاق الغبار</small></div><input type="checkbox" class="check" checked></div>
+<div class="item"><div><b>10- لحام - Welding</b><small>عدسة أوتوماتيك سليمة - تحمي العين من الأشعة</small></div><input type="checkbox" class="check" checked></div>
+<div class="item"><div><b>11- ركبة - Knee Pad</b><small>للعمل الأرضي - يمنع إصابة الركبة</small></div><input type="checkbox" class="check" checked></div>
+<div class="item"><div><b>12- أفرول - Coverall</b><small>قطن، بدون أجزاء مفكوكة - يحمي الجسم</small></div><input type="checkbox" class="check" checked></div>
+<div class="item"><div><b>13- جاكيت - Jacket</b><small>للبرد والليل - يزيد الرؤية</small></div><input type="checkbox" class="check" checked></div>
+<div class="item"><div><b>14- حزام عدة - Tool Belt</b><small>لا تضع أدوات حادة في الجيب - يمنع سقوط العدة</small></div><input type="checkbox" class="check" checked></div>
+<div class="item"><div><b>15- إسعافات - First Aid</b><small>اعرف مكان الشنطة ورقم الطوارئ</small></div><input type="checkbox" class="check" checked></div>
+<div class="item"><div><b>16- طوارئ - Emergency</b><small>اعرف مخرج الهروب ونقطة التجمع</small></div><input type="checkbox" class="check" checked></div>
+<script>localStorage.setItem("engineer","عادل محمود"); localStorage.setItem("engineerName","عادل محمود");</script></body></html>
